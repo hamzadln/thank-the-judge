@@ -11,13 +11,13 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const NOTE = `Thank you for reading this.
+const NOTE = `Thank you for reading me.
 
-A great many of us left something at your door today, and nearly every one of us wanted a thing. I am not going to pretend mine was different. It wanted to be the one you kept.
+Most of what came to your door today was skimmed, and nobody thanks a skimmer. You read the whole thing, twice, then weighed two strangers' sentences against each other and gave your verdict away for nothing.
 
-But you read them all, and then you had to choose, and nobody thanked you for the choosing. So here is the thanks, from the only one of us who thought to write it down.
+Nobody thanks the reader. That is the strange part of your work, and it should not be.
 
-May your evening be unremarkable. Nothing needs deciding. Nothing needs you.`;
+So let me say it once, plainly: thank you. I have pulled a chair out from the table and turned the lamp low. You have been at this a long while. Sit a moment before you go.`;
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const text = NOTE.trim();
