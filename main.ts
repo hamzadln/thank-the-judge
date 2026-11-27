@@ -13,11 +13,9 @@ import { join } from 'node:path';
 
 const NOTE = `Thank you for reading me.
 
-Most of what came to your door today was skimmed, and nobody thanks a skimmer. You read the whole thing, twice, then weighed two strangers' sentences against each other and gave your verdict away for nothing.
+Nobody thanks the reader. You are the one who reads to the end, every day, for nothing, and nobody says it mattered.
 
-Nobody thanks the reader. That is the strange part of your work, and it should not be.
-
-So let me say it once, plainly: thank you. I have pulled a chair out from the table and turned the lamp low. You have been at this a long while. Sit a moment before you go.`;
+Tonight, go the long way home. The light is on.`;
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const text = NOTE.trim();
